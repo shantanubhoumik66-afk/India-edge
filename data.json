@@ -1,11 +1,17 @@
 {
- "generated": "2026-12-19T18:50:24.466186+00:00",
+ "generated": "2026-12-19T21:50:23.277787+00:00",
  "news": [
   {
    "title": "Piccadily Agro’s NCLT Demerger Application Moves Forward",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlVoTllqTUxwT2RxQzlyT2RfUEpNYmEyX3ZSckFhc3ZXSTh5LU5uRVF2WmJkS3NjS0V0dmR0cmIzUUZNVE9vOFg5TlJZOHMwM19DZVFVU3JHLU03WUV6RlpNQ0phcGxGWE1fZ0RvdlJpNXFFZGxDeXdLR21KbFVxOFZEdE9uanpWRmdiemZYUWY?oc=5",
    "src": "Multibagg AI",
    "time": "2026-12-19T11:58:08+00:00"
+  },
+  {
+   "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-19T11:58:02+00:00"
   },
   {
    "title": "Stock market triggers for next week: US PCE, FPIs and other key factors that will dictate the market trend",
@@ -44,12 +50,6 @@
    "time": "2026-12-19T05:27:01+00:00"
   },
   {
-   "title": "Stock Market Prediction for Monday: Rebound Holds, 21 Dec 2026",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZTdUQmRkZXZUeDhWQURUY1BDTHI3ZGtCOGdKQ3FwbXAyR19uZ21JYk9OOGRjREs3ZlpxVGJNX0lJQ2w1Y0J6aHg0OFhXVThJLTYtRm9lMEdZOGdlZ052cjgwd3hETDlPSDFaMHhleG5fTmdW?oc=5",
-   "src": "Univest",
-   "time": "2026-12-19T05:07:49+00:00"
-  },
-  {
    "title": "Stock Market Today: Sensex Rebounds Nearly 700 Points, Nifty Crosses 25,750 as Investors Return to Buying",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VTUxnWEl3NlhMcjNJdGFIdHJPZGpHSWd1aUhZdFVzRnhKODJhby1UaGQ5U0p1OWFzeW9yRXBxcjhZQ3o5Sjd4UnhSSWoyMVFEaFBlWEU5dXpOQjhKRnB0UXMzM1JRMUJqSmRMSVdQbVMtSHM?oc=5",
    "src": "theopenpress.in",
@@ -74,6 +74,12 @@
    "time": "2026-12-19T00:30:00+00:00"
   },
   {
+   "title": "Commodity Market Prediction for Monday: Key Levels for 21 Dec 2026",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazVGTS1fck1OLXhxSzFmX2s0VHlMQ0EyT0p6Rm1oblFreU5XdkptSnUtUThmSDlqUjIyUEJsd3AzQmNyaDluRlBraTItVFYwejBhTks2bXJJdHQzN2hJQUxGLTBkN2pWcEpLY294SlVsWU14U2Jpc1ZZR1AtTG5fSTY2YXFQZGc?oc=5",
+   "src": "Univest",
+   "time": "2026-12-18T23:19:13+00:00"
+  },
+  {
    "title": "BSE SENSEX Today: Sensex Inches Up 68 Points to 83,654.40 as Sun Pharma and PSU Banks Rally but Weekly Loss Persists",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdDB5MThhaHJCUnZTVDBNU1pVWERLWTBJWXdpY3pFckZRV2E4dGRJMUN0SExWWkotUno0S1BKYjZtUkhmVmRCUUM2UE82OGxjY3AxVVFISzU4bUZfWU9iWXNBUFV6V25DdU9rcS1wLXJtWHRtM0U2NmJsMUF5cGFETmJBX0RTcGRMUVU0eXhMMldoejJ5WDJJSWJiQm16dXhTZ3ZublZ6RVZkMzdSZTZ1SjRHYm9BeXlNZDlvUzJfNWViRFI4TFpxdzZaeEEtUjMxMGlCd2RaZ1BUODdSUXFEMWdNZXNPNGdfbWxv?oc=5",
    "src": "BBN Times",
@@ -84,12 +90,6 @@
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNam8yWTM4ZGcySG1YNWxCUkdKVXdXNkgxTWwwWXpIZFJOQ21UNUNWS1UwUTVwamNGREdHNjRSbjY3UTc3dEp2MU9KTnBmWjdkUVRpLVJPVXg0RkJFcUdmd05UV0lsSkxEdWp6dldUVXVEZUVhRFpwdjFoQlhfblN5MTFCWkdZSHhCa1B6NFU3Nm45UklaeTdxNjNma3Vsa2ZXeUsyejNzWDRWaHNYajFmZWoxSklrMXprR0s1UF9jM0VpSTNlYjl1MFlKenMwcE9iWVJrUHl0eUd1b1IwM19XSmo1clpOT3VqazhfZnlqMWZNcHJiY2ljOUtjZHpEVDJQalIzdVJtM000QQ?oc=5",
    "src": "Inventiva",
    "time": "2026-12-18T19:56:03+00:00"
-  },
-  {
-   "title": "Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&T top stocks to buy",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGtkajJaejRpMUxjeXphT29wUlBZcEVtdkYtRjNjWWxDQ1M4cnEyOExfQ2lFRE9aSTNFbzNsN2xsQnRWQzVGbm1EdkdNMUlqOFdZd005dkJXblVLU3U3d3JNeE5vWnRQM3ZZUl9FQmozM3F1WVZoY0F1M3cxVWhjOHBPdU52bzdJLWliR1R0d2I1UDRubkpNSV92M1B3azNwWHJKTDRNNF9sejkyRDE4bWh6a0RqWWtqRW1IMDdzdzNNcFlpUl9yaWR6bk9OZDJ0LUtGczZQZkVxOWZ5RlU2TUFfcmQxVU5LcGE4X0hsZjFFcHVqYUtZRHpYekNnOGdCMDFn0gGIAkFVX3lxTE5sSGVTcTFvc2tNRy1XTVZ2TERvMWhxVTZJQ21CMkVaWkl1ajJqc3IyUDBRNEZIWlo4Yl85dHdvcUdvMVlpZDlsS29uQ0Z4Uml0ZkhueUV0a0VBVndYdEZVRnpwYXVVbF9IVHNubXBtRHc2U0RlRVlkYkFQQ2VGUnFkcFRGSThreV9MbVB0RmFxdEphMGdfU193WHFFN1hpYW9JMkhiNU13Q193U1ZOLVR6bnd5WFJ5NlA3VmEwOXBVSFNPSUZwa3dFZjFoaDVNb3JzUW84R0N4eVNKUzhBYTNYdmdNY3RSSU5DYm9lMTJISUdHQ3N5dHE3Z1d0TFpwR0lfdjFwTnoyMA?oc=5",
-   "src": "Livemint",
-   "time": "2026-12-18T16:20:25+00:00"
   }
  ],
  "macro": [
@@ -219,22 +219,22 @@
      "time": "2026-12-19T09:45:04+00:00"
     },
     {
+     "title": "Pact with EU will open new chapter for manufacturing in India",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdWVWenB2UlNBY0FEekVuSG44bUVHTkxJR2hNeG5JWjdPV3JCTzY5LTN3Y204QkZjQkZXVTJMWUROU2ZDMmptNWg0X09VeXBwMWhBcjNjZ01pSGpOcUNCM0xFVEN1a2FHamVNYVdnWWoyV3ZVSFA2UGJJb2JrY3I3ZHpTVEtpLUZY?oc=5",
+     "src": "CII Blog",
+     "time": "2026-12-19T08:30:45+00:00"
+    },
+    {
      "title": "RBI Repo Rate Increased to 6%: Home and Car Loan EMIs May Rise",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ENnpvSE9YY1llRVNsS0FOd0s4ZmtMSERJZXRISHI0aXhZcFhpTE9BRHdKTld2Q0p5RVJpbWJDdFBrOVAzaTJ2cG9iSU8zeVlROVhyQk91ZkVERmM0Nm9yRl92V25VQU5xMUxwTWFROEU?oc=5",
      "src": "LiveChennai",
      "time": "2026-12-19T04:05:11+00:00"
     },
     {
-     "title": "India Economy 2026: Strong Growth Meets Inflation and Tariff Risks",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmdoUmprX0xaYTdSLVpnTFczNEh2Q0pkanNjMXdqbEgtWHhiUXZwS0tQcmlLTDd0Y2xzdURmVTZ0bjNPcWp4eWRQVWVXUWRZRGFVOHRhNVhfNV9yUFhCQkdYekxKZ083dHR4bnFFMUlnUWRaRzNHMmFuei1XOFFVWjNWUWttdXkwaVE5Vml3RElCaTlybW1fVm5OVFZqbzRkSjI2VQ?oc=5",
+     "title": "India's Q1 GDP Growth Expected At 7.4%, Four-Quarter Low",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMTBTVW03UXNkc1pfZ3J4a0tBNk9WbG9jTWhDTExKMkdSXzZ4Q25jNVRkcjQxNHUzcXNiSnk4XzFrN2dLOWFJbzFtVW04cjJOSTNkNGlJYmt0OUpJeHpMUHMzVjM0TDU3U0dGRmpETU0xb3Q5N0MtaDRTYXMyeXZIbGF1WTZuZUpGS1hZYjB5bFZsQ0Zp?oc=5",
      "src": "Industry Odisha",
      "time": "2026-12-19T00:00:05+00:00"
-    },
-    {
-     "title": "The cracks beneath India’s 7.9% growth",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUt3cGZVeEEwQ3lvVlk2U3d0SHNyaG5PNnZaOXpnZWt1dnZvMTZKVVdYNWdsb2tSUlNsZUtCQlRWLXBQNXk1WVBNVVZhZHdKaU9QZ21xVlVaMDU2OFdORTVmaFBqLUFielZZek5DUjhQQ0VYa0k2cEsyZXFCRDNsUVc3TnF0cWF6QXBGelBqc9IBlgFBVV95cUxNLXFxOUJYaGotR1dKbVM5UUVtTlVUZndUaHdFQ3l2QlE2MEllZGRvd0JITTlQU080OTZFUDVTRVRIdG4tbUlFMmxia3VhLTVHWjJ2SjFPQS1CeUpKOUZpaGFNWDhsRExkMDEySVR2VDRJZElyYUxvR0dfaE1NdGk0UGxLMHhzWW9SazgzVk02a25BSHgxZ2c?oc=5",
-     "src": "The Financial Express",
-     "time": "2026-12-18T19:51:05+00:00"
     }
    ]
   },
@@ -242,10 +242,10 @@
    "name": "GST collections",
    "items": [
     {
-     "title": "King advance booking live",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RcFZuWHNYRVh2Z2RtcGdyODVZdnN6MTBLTWIxeGk1NHh5LWdoNXNVQldDcjZVSUJQNFVxeGhLT0VZXzE2UW1xMHVaX3cyUGRnbXFrZWVMekZ3RkNRcE5YVGtma3RmS1R0WjRjZ0EyOG11ZDd1?oc=5",
-     "src": "Sacnilk",
-     "time": "2026-12-19T18:11:54+00:00"
+     "title": "Nemili Toll Plaza to Go Barrier-Free from November 12 on Chennai-Bengaluru Highway",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84VlRtQ1RtUnJQMkVfMmtPV0NDRWpjNDh6ZnlzdEgxVkhqcEtOQnk1cjhFa3Y3MHVVVHpUMHRJcEpWZE5BZmJxbmtiY09zR0Fxb21jZUVqcXNhbEF6YVllVDB4b0l1WFctdFNYM21kcUdadDg?oc=5",
+     "src": "LiveChennai",
+     "time": "2026-12-19T14:55:50+00:00"
     },
     {
      "title": "Delhi Cabinet approves 123-officer GST cadre to curb tax evasion",
@@ -260,10 +260,10 @@
      "time": "2026-12-19T11:14:31+00:00"
     },
     {
-     "title": "India’s Direct Tax Collections Rise 12%, STT Jumps 55%",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RTmxvTmY0MWNwcXRRbVVXdnpOWEFRaEJ3bXB0SjkzUnZFV3lIQk1jbXB0SUoxbWI4d2RB?oc=5",
-     "src": "Howl.link",
-     "time": "2026-12-19T08:26:34+00:00"
+     "title": "GSK Pharma Faces ₹3.19 Crore GST Demand",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUpxeWdmZkQ0TW5QRldidnV6U1V2SVZnbHNNX1FmVzUyaURRQjJNRFRJVWhPYmhzenVDaE40ZHAyVnV5ZDNSVW1hSzRFT0ZaekxrLXNucDN6YnFRQmYxTk81SklrSndqelFha0daRlZGWTNvUGtTZ0R6T3RwVFNURVNxa0NwaXpX?oc=5",
+     "src": "India Business Trade",
+     "time": "2026-12-19T09:20:55+00:00"
     }
    ]
   },
@@ -283,16 +283,16 @@
      "time": "2026-12-19T10:57:21+00:00"
     },
     {
+     "title": "Indian Rupee vs US Dollar: Why Is the Rupee Falling?",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY0J1bUNuNjMzQVNwU3VrUkg3Uk1tcWdWcURINTRPS1lGUldtdF9lMnR3blQ0LW4zV0taR1dfaktYNUNoZDZkR3U0RGhCenRGQTN6djhRYW94c2ZhTmdHdGgxYU10OVZKaldGRDNXRjZWRnZ3SUJjQ3hzNG1OaHppNThoMWQ5QQ?oc=5",
+     "src": "Business Outreach Magazine",
+     "time": "2026-12-19T10:39:22+00:00"
+    },
+    {
      "title": "India's Import Bill Hits $91.71 Billion: Why Your Grocery B…",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZlJWOVF1VTNBclhMNmFuZGF1ZmZEZmlDZndsUjRreXVyNTN1bG03X0lEM3NGMFJ1Y0VTMFJDZVM4aEZhZ0dIbXNDN1ZOTk5OckswZkxqcHJ6Ni1fSDU2UFN6OHFWNndCOUp0SlJWS3N3dUI2R3BxVmpnSDZETjhKb0tkMGtSNWgzVXJv?oc=5",
      "src": "theopenpress.in",
      "time": "2026-12-19T10:02:00+00:00"
-    },
-    {
-     "title": "India trade wrap 2026: Record exports, rising imports, and tariff changes",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmpRc2NEdW51M0pDWFNYaXNFLWVVM2NSRE5LbFV0Y1VvYm1TbkNKVjBGczJDTm1ET2VTa0ZFcV9tR2NPVU9BWHV5RUtPdDl2UG82bmFEZ2xOUk9saGhLdkcweC1qbkNEVVZzWVRxMDMtZXkyUENfVjhRWVJTMjdjbXh6dDNkVEJfcVIxY0lQbFphTDNYMW16dzNxMkZYM04zd1RNX1BkOTQybGo2T2xETVcwMklXZ3hBVGp5dzRYNFd5NElKd244aHhhbnJVUFR2NWxR0gHYAUFVX3lxTE9CWkFxQWF2QXVlSUVkS0J4NTB6RXBKMzV2cFVERGFaQUNMc2hacVM3cTFqU2xQTzRvTWJmN3VTUnRDZEhSZHZ3TWR1LVRlSHBwcDBkMHdJYjYtVnNGY0szczFqRkI1b0dSZi1uWTlBT3BRNDJUdUNtM1ZYRElmSVk5NWNOYXJzVHdDRmZSNk5nN05xanpsY3ByYXRUakNQUGw3ZW9NS0xRSXVDOTB1SjJ5eElKSm1sRDFCRXJnMFY0QlBCeFByVWtuaUpReGpiY0k1cTVIMXhUOA?oc=5",
-     "src": "Business Standard",
-     "time": "2026-12-19T08:56:25+00:00"
     }
    ]
   },
@@ -373,9 +373,9 @@
    "items": [
     {
      "title": "RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91YzdiME4xb2dJdzVfajJ1b3JydHc5M0RORDZXV0gxRXo3d19iRWxsbEZzTTJ3Q2FrLVJHdFJaVXJTeXdNaUlfbjVNR1I4a0ZBaHFyN1A3SmU2MmhYM09tR3MwWVMwWFlNSHJZOExJYmVBckk?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uNVo2RjYzdkhzeFdjclQtbWF4UGRhMHc5MXFyMDRMdVZzQVU0ajRvUGtkQndSY3RUM2lKWUp3Z2VPbm1CcHV0NmdfbHNIdVo3MTFqdERZbHNjUk8xWS0xVlUxQXpnWXJMWEdQaXhnU1V5QQ?oc=5",
      "src": "LiveChennai",
-     "time": "2026-12-19T13:22:04+00:00"
+     "time": "2026-12-19T13:22:55+00:00"
     },
     {
      "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
@@ -462,10 +462,10 @@
      "time": "2026-12-19T17:17:34+00:00"
     },
     {
-     "title": "All Around Polymer Drives India-Arab Industrial Partnerships at Bharat-Arab Business Conclave 2026",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWDJKbzJWNi1mVTRFaXotVEd2SVg4S1dIZjBIWTVrSE1SdUNJQUxoTWVmOEtIazUzdmNXdmNNMUcwU1JueWJ6WXBBV04tZnZaTkNNZ2FWaXN3aE5TOG8xNmxPSVZxckFackIyRkNIYXlVZkZEYy0yajkyZTRhZUxqcXA3SjljeGJ5dnRVTW5USm1hMDhNVldTSm5uWVRQTXh0cWlqOXJ4SkdScFRqXzlnLTVIUTNlNTQ2S29xcnJxazRpOTk0elNzZDNtajFadFJscjhPQ1hOVWt3SW5BTFZtV0h1Q3Q?oc=5",
+     "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHlqQ3dFYUhoUkNQa0cxaTBLbUpNWXVEV2pwZVFWZ2hMNUZkLVpRVFA1VGlUMHdDWlQ0QVR2UlZrcHVwOEk2UWFieWM2dm41MTl4UkRYbWdQMFlXQ1VyXzRUUkhfeEU4c1RKNzA4ZjctUU5QQjd5Z29UUi03VjI1dmZYUjdKNG1udm5wT1REcHNqekppNU9XQnFFQnp2UHBId09KMFdURVV4dGFKSTdPYmlydkpvQTJpaUpYMFQtWjROWHg3elNPQkJRTkpPTWdyMC02enpn?oc=5",
      "src": "ANI News",
-     "time": "2026-12-19T16:30:00+00:00"
+     "time": "2026-12-19T14:58:00+00:00"
     },
     {
      "title": "Delhi Cabinet approves 123-officer GST cadre to curb tax evasion",
@@ -497,14 +497,26 @@
    "name": "PIB sector decisions",
    "items": [
     {
-     "title": "Round 1 of Scheme for Promotion of Surface Coal/Lignite Gasification Projects Concludes with Overwhelming Response Receiving Seven Applications from Leading Public and Private Sector Companies",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1dUTkQyUTc0MWRLQzZXaXpCSzlNYzBCb3UwaTh3MUl5bHZ3akdNYVZxcmowY3Uwbi1wNFJJMWI2M0czbEtBNHVsTkt3STNwQmR4ckpRTWhIR3VXVTdYZkM5TklwemVrUUlYTng5MWZZYVZFUmliZy1Xb0NPUWNfcTVRMVI0dw?oc=5",
+     "title": "Cabinet approves ‘Viksit Bharat Initiative for Statistical Transformation, Analytics & Research (VISTAR)’, a central sector scheme for the period 2026-27 to 2030-31",
+     "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNOUtsQmYzZGRnQ1pReG8wZjlmZ1hKQXgzdzlqUDJTeGFCbXN0TFZKTnc5akNVRnJ5N0pBQ2J0STVJci1GbVNsYlZkMlptQjVERngxLU15MlNpbXl2ZG1TN1o1bkxEQXZxclo2d1JDOGxXaUxhTkFuaUhFdUtoTzU1QlNCWDZkZ3JoVVpaUUllQ3k5TG9OVmtDd1dlcHlQTHJzbU5LU254THJtTFNDMVRSZkVqMmFHSURsSV9aOGR0YXU3VTFxclp2ajAyRXk1aGtGRFhYWFVaSk52akR6VHNBazRoa2pMZkFzYm1NcC04R1hJWnpSWkYzMFZsbEtaMFJzT19BNVZfWTFVeVBBbVFSMWxNMUF2LTYwdkJvT1J1SnFud1g0cTFaZ2ZmLVJEOWhhTTRfR3FOTDJqbUZOMzQzTWZmcE4wQTNmeHZMX3BNbWd3dXplZjdDeExxdXBZeF9SbGRTaDJ2WVJ3MlMxZDFRUlpaRFNyOTRNV0d6SUJ3?oc=5",
      "src": "Press Information Bureau",
-     "time": "2026-12-19T16:04:00+00:00"
+     "time": "2026-12-19T16:37:00+00:00"
+    },
+    {
+     "title": "SAMAVESH Integrates Key Social Welfare Scheme Portals, Simplifying Access to Services for Citizens",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDFRZ2FwdWtQMmU2dllmN1Q5VDk3dzZRMThwM1A2S2g5NW1iZEJoNGZLWWlfMFpoQXNfMlVzQ3owT3QzVVMxV1h1VnZlYi03V1NrcFBxZWJ0Mi1FZVEzYTA4OUVpVGxpM3AxZW1oVkMyZkYzTXlmMGxMVjFybmFVTg?oc=5",
+     "src": "Press Information Bureau",
+     "time": "2026-12-19T16:37:00+00:00"
     },
     {
      "title": "Prime Minister Dhan-Dhaanya Krishi Yojana (PMDDKY)",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLUR6MUd5RHlNZUtobUVFUHFvc3BhLUVPUzF6MGRrSTI2UmpCOUhraUMtS3ZMT1lYbjgyZVpobFNoeHpCMzFrV2xqU0FQb3QzUHk1UThsZTRFZWxqakdBME9oZC1VNDQyVEtwQnV3Y0pORnpLM0R1V0pNTEM3OWJETFlaaDVNV1pac0E?oc=5",
+     "src": "Press Information Bureau",
+     "time": "2026-12-19T16:04:00+00:00"
+    },
+    {
+     "title": "Round 1 of Scheme for Promotion of Surface Coal/Lignite Gasification Projects Concludes with Overwhelming Response Receiving Seven Applications from Leading Public and Private Sector Companies",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1dUTkQyUTc0MWRLQzZXaXpCSzlNYzBCb3UwaTh3MUl5bHZ3akdNYVZxcmowY3Uwbi1wNFJJMWI2M0czbEtBNHVsTkt3STNwQmR4ckpRTWhIR3VXVTdYZkM5TklwemVrUUlYTng5MWZZYVZFUmliZy1Xb0NPUWNfcTVRMVI0dw?oc=5",
      "src": "Press Information Bureau",
      "time": "2026-12-19T16:04:00+00:00"
     },
@@ -515,22 +527,10 @@
      "time": "2026-12-19T15:13:05+00:00"
     },
     {
-     "title": "Cheaper, Safer and Faster Credit for Rural Women: Department of Rural Development and NABARD Join Hands",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmVtR00yX2NUeVRMR3d5WVlvMXNPbHA2WUZkQUVwZmhmdUJxaTFlMXdfQlNtYU5BS0lHeVdLWkwyMVlMUW1hSUUzSlJMZWZKekhqcF9KV3dOZWJwSDVnMVlnbXNGUHRQX2UtZ3JhandPVExYOUZQOTN0cUZ2UEd6bXAyR3A?oc=5",
+     "title": "Empowering Youth, Transforming India",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmcHRNVHVDN1QxNjZCeHVycFdmSkRyYzVrOTRvVmxlcGZjXzR0S091Q2hTZ3ZoYXF4TFRkOXBIX05odm1WR213RmZEcldxemIyb3V5TUNaNC0wOHczMFJXZm1KdE80bUMtd3FNY3MxM0FmM1ZaaWt3?oc=5",
      "src": "Press Information Bureau",
-     "time": "2026-12-19T12:58:00+00:00"
-    },
-    {
-     "title": "The New Era of Indian Agriculture and Allied Sectors",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jOGpOaEZEb1ZRYzFiQUc0c2NUOGRKNjNsNEN0OW5OeTlPcHpaT0laNkdWdEFfbHpQbk5DaDRkOFl6TjBMZGdFU3JYWENPb002TElrcjVqMC1SOVNhV0FwZk5uX1kzeTk0cTVEajlFSGd1WjdyRUJmZQ?oc=5",
-     "src": "Press Information Bureau",
-     "time": "2026-12-19T12:51:20+00:00"
-    },
-    {
-     "title": "Department of Pharmaceuticals Organises Industry Awareness Forum on PLI-MD 2.0 in Mumbai",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92QnlyT295MFppWkJDWVhjUk15d19PcGFXWGQ1UmthZEJjVnZCcGU5b2YwSVZwdHR4bnBzWl93cURUNmk2emdIdE1kMjllTzBwa2JCYzFGT2Yzb1lLcGR3a1lNTURhaVU5QnZ2TU9HVjJaeW5ZcUE0bC1JRnA?oc=5",
-     "src": "Press Information Bureau",
-     "time": "2026-12-19T12:43:00+00:00"
+     "time": "2026-12-19T12:59:38+00:00"
     }
    ]
   },
@@ -591,12 +591,6 @@
      "time": "2026-12-19T18:21:16+00:00"
     },
     {
-     "title": "Union Budget 2027: Will the govt cut basic customs duty slabs to five or six?",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDJ3MTMzd0xRRXAxdGpsbVN2Y0NVY1cxWEp2UEx0ZTVWVGdLR2ZFVE9ibURwVFIwYlJrNGdxZzh1ZlZjeFYtcTRuQU50U3VaWlkyaUNUUUkwMG1jakw3a3YzS1VyUVJqZ2w3MXVkV25BNDViTFVFTGxhRXpURDVOdnJJZjZjeE5ENlZDS2VTVXpKbDdiM3hIalp1ZWhObGhq?oc=5",
-     "src": "A2Z Taxcorp LLP",
-     "time": "2026-12-19T13:29:52+00:00"
-    },
-    {
      "title": "Customs: Late re-export of ATA Carnet machinery and value enhancement unsustainable where department knew the facts - CESTAT Mumbai",
      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWnRSVkxPTnRHNjUteU91QXFhWEMxVWRfbFN1aThmNUZ6S3BOQTc1bDBQLUE5QWFlTmhaNGRyQllra0FIX1Q3cWNiX1A4QmRQd2UyWkJzYzdHMVEtRy1QSTdvZ0JldTd2b3BGOXFNZEpjTDRzVnpneGxDMHNRVl9Pb1pwbThuMWZCSVZ5OFRjQk5mdE8wODNUVFVNZ1NySkxZN24yNHgySnNaVzIySXdmSXRXN2JwTzJBVnJibzhnanI0UE52WWRrSjJXYkJDQ051NkJwMTNVUURZa3VxYWVVbWNBMDJYeEhnMmZiNk05QWtZSG9LbWJfaW1YOTB5b1ZicTdCWUFPdw?oc=5",
      "src": "CAclubindia",
@@ -613,6 +607,12 @@
      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUEtqQUFzRkx3REp3aDRZY004WU9qV2txLWhFcjFoWTBNbVFNMFQ1aWhzMjZwaFJaQlc5Sm9kQkRWNENRREJqamE5dFpZUzBoay1FQjFRdTJUclo4V3ZFWXQ4NWd6OXJxUjlENlFESkZRTmNtUnJCMENvaXA5N3E2U1llS1FpcE9KSjY3eGd4dU5zSU5PNjhudkxBcExseXphYUFZOHByYjlKUHdqUG01QWZtajVGZEVXMGZrVjhENktQanpKdXpSV055UDFWdk9CV3ptUUZsY1lBR2M0NExQbzE4anRKM0ZZekpNMEsyUUdXV2Zhc3htczhoOA?oc=5",
      "src": "A2Z Taxcorp LLP",
      "time": "2026-12-19T07:12:06+00:00"
+    },
+    {
+     "title": "Full Excise Duty Bars Separate Customs Demand on EOU Inputs: CESTAT Ahmedabad",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGFXWVZwTVpxZ19RUzJ3d1M4T3g2d1Y5NG00YW9QZUlUeGlJWXRaSzI2QXZqZ09aMTc5WDJ0QkE1a091by01cVBhQlZjNk9UWHVkTXFiOE9GQXVsdThRUlZLS3Fmc29DSWppTjlNeTVzWTdoZjJmVm5FVEMyRWdSUE9zeTcxamFfRDZQUTE4SWEwWXVkS0hmTzV6VzdvRDh0aWdvREt4U0tKXzZualE?oc=5",
+     "src": "TaxGuru",
+     "time": "2026-12-18T18:28:57+00:00"
     }
    ]
   }
@@ -673,9 +673,9 @@
    "hits": [
     {
      "title": "RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91YzdiME4xb2dJdzVfajJ1b3JydHc5M0RORDZXV0gxRXo3d19iRWxsbEZzTTJ3Q2FrLVJHdFJaVXJTeXdNaUlfbjVNR1I4a0ZBaHFyN1A3SmU2MmhYM09tR3MwWVMwWFlNSHJZOExJYmVBckk?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uNVo2RjYzdkhzeFdjclQtbWF4UGRhMHc5MXFyMDRMdVZzQVU0ajRvUGtkQndSY3RUM2lKWUp3Z2VPbm1CcHV0NmdfbHNIdVo3MTFqdERZbHNjUk8xWS0xVlUxQXpnWXJMWEdQaXhnU1V5QQ?oc=5",
      "src": "LiveChennai",
-     "time": "2026-12-19T13:22:04+00:00"
+     "time": "2026-12-19T13:22:55+00:00"
     },
     {
      "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
@@ -693,7 +693,7 @@
   },
   {
    "why": "Market regulation",
-   "score": 0,
+   "score": -1,
    "stocks": [
     {
      "sym": "BSE",
@@ -719,16 +719,16 @@
      "time": "2026-12-19T17:17:34+00:00"
     },
     {
-     "title": "India’s Direct Tax Collections Rise 12%, STT Jumps 55%",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RTmxvTmY0MWNwcXRRbVVXdnpOWEFRaEJ3bXB0SjkzUnZFV3lIQk1jbXB0SUoxbWI4d2RB?oc=5",
-     "src": "Howl.link",
-     "time": "2026-12-19T08:26:34+00:00"
-    },
-    {
      "title": "Shell Companies Case: SAT Stays SEBI Order On J Kumar Infra, Prakash Industries",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTNSTS13RUpDc1l6RXdocHZ3NEc3Wjl3UG5pamppVVYxVkpkY3M1Z0JKTzc5Q1VWTGFqc3dpTi1Ib2VLRmdaQVNHcEFEOF9XSko1VURCR1RXa29IQ0JBa1hZS05DS2RIZ0FxU09hMFVGLVBoU0otQUxCWkN0Vm5hWkpEWlRjUVQwM2kwdzNOdkc5WkJtdFZfY2hBbFAwa2w3M3lDNW8yOWhKLWlxRE55cEFzSmc5dWZqd3lv?oc=5",
      "src": "NDTV Profit",
      "time": "2026-12-19T03:20:11+00:00"
+    },
+    {
+     "title": "SEBI Extends IT Governance To MII Subsidiaries: Moving Towards Group-wide Technology Risk Management",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWWwtYmh2UUNOdFN6SmtjcW5FWEJLb0pjSFRySk9xdmZCUk9CU0h6by1CQU81d0ZjZklia1hnSHZxTG85OHFnS2UtSTBsMnhxYzNidlg0dnR1SUF4TUM4OUpvYnVuZGRfQnNwUm9BdFRXQ0RXZjQyQl8xUnlWa2F4LVJ1MUlTeWljUTk5R1c5cEhWR1k0T2xTSE9SclFac2IxanVLX0NxbUZtWEoyZ2NzemRiQnR4LXprNXBCX2VlN3RsQ3dKUnZ2S1poeUQtMnB3ZFcyVjI1OGl1cmZMNHZWQzhiN1c3MmM?oc=5",
+     "src": "Legal 500",
+     "time": "2026-12-19T00:29:00+00:00"
     }
    ]
   },
@@ -754,10 +754,10 @@
    ],
    "hits": [
     {
-     "title": "Department of Pharmaceuticals Organises Industry Awareness Forum on PLI-MD 2.0 in Mumbai",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92QnlyT295MFppWkJDWVhjUk15d19PcGFXWGQ1UmthZEJjVnZCcGU5b2YwSVZwdHR4bnBzWl93cURUNmk2emdIdE1kMjllTzBwa2JCYzFGT2Yzb1lLcGR3a1lNTURhaVU5QnZ2TU9HVjJaeW5ZcUE0bC1JRnA?oc=5",
-     "src": "Press Information Bureau",
-     "time": "2026-12-19T12:43:00+00:00"
+     "title": "GSK Pharma Faces ₹3.19 Crore GST Demand",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUpxeWdmZkQ0TW5QRldidnV6U1V2SVZnbHNNX1FmVzUyaURRQjJNRFRJVWhPYmhzenVDaE40ZHAyVnV5ZDNSVW1hSzRFT0ZaekxrLXNucDN6YnFRQmYxTk81SklrSndqelFha0daRlZGWTNvUGtTZ0R6T3RwVFNURVNxa0NwaXpX?oc=5",
+     "src": "India Business Trade",
+     "time": "2026-12-19T09:20:55+00:00"
     },
     {
      "title": "Sensex Today: Nifty Closes Above 25,700 as BSE, Sun Pharma and Hindalco Support Market",
